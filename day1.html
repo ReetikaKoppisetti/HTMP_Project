@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development</title>
+</head>
+<body>
+    <header>
+        <a href="home.html">Go Back Home</a>
+        <br>
+        <br>
+        <hr>
+        <hr>
+    </header>
+    <main>
+        <h1>Web Development</h1>
+        <h2>How does Internet Work?</h2>
+        <ul>
+            <li><h3>Principle 1:Need to share</h3>
+                <ul>
+                    <li>Computers have information. One computer (A) wants it on another computer (B).</li>
+                    <li>The old way: copy with a USB or something physical. Slow and not easy to grow.</li>
+                    <li>The better way: connect them with a wire and send bits (0s and 1s) directly.</li>
+                </ul>
+            </li>
+            <li><h3>Principle 2:initial-scale</h3>
+                <ul>
+                    <li>If you add more computers, wiring every pair becomes a mess.</li>
+                    <li>Fix: use a central box called a Switch. Every computer talks to the switch, and the switch sends messages only to the right computer.</li>
+                    <li>Result: a local network that works well in one building or a home.</li>
+                </ul>
+            </li>
+            <li><h3>Principle 3:Connect works</h3>
+                <ul>
+                    <li>Different local networks (in different places) also need to talk.</li>
+                    <li>Fix: connect the networks themselves with a device called a Router.</li>
+                    <li>Routers pass messages from one network to another, making a big web of networks: the Internet.</li>
+                </ul>
+            </li>
+            <li><h3>Principle 4:Addressing</h3>
+                <ul>
+                    <li>To reach a specific computer far away, every device needs a unique address.</li>
+                    <li>This is the IP Address (like 142.250.184.142).</li>
+                    <li>Routers look at the address and decide the next step to move the message closer to where it’s going.</li>
+                </ul>
+            </li>
+            <li><h3>Principle 5:Reliability and Fairness</h3>
+                <ul>
+                    <li>Problem: Big files are wasteful and fragile if sent all at once.</li>
+                    <li>Solution: Split into many small pieces called packets.</li>
+                    <li>Each packet has the piece of data, where it’s going, who sent it, and order information.</li>
+                    <li>Packets can take different paths; the receiver puts them back in order and asks for any missing ones.</li>
+                    <li>The rules that govern this are called a protocol—the main one on the Internet is TCP/IP.</li>
+                </ul>
+            </li>
+        </ul>
+        <br>
+        <hr>
+        <br>
+        <h2>IP Address</h2>
+        <p>An IPv4 (Internet Protocol version 4) address is the classic IP address format everyone is used to seeing.</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN4QqVYE7iOScpM8igIoTfPyygIKr9vs8X_A&s" alt="Public IP Address and Private IP Address" height="250px" width="450px">
+        <ul>
+            <li><h3>Public IP Address</h3>
+                <ul>
+                    <li>Analogy:The company's main, public phone number.</li>
+                    <li>Uniqueness:It must be globally unique. No two devices on the internet can have the same public IP address at the same time.</li>
+                    <li>Purpose:To be reachable from anywhere in the world. This is the address that web servers, email servers, and any other public service use.</li>
+                    <li>Assignment:It is assigned to you by your Internet Service Provider (ISP) (Comcast, AT&T, etc.). You don't control it; you lease it from them.</li>
+                    <li>Who has one? Your home router has one. The server hosting google.com has one. The server hosting Netflix has one.</li>
+                </ul>
+            </li>
+            <li><h3>Private IP Address</h3>
+                <ul>
+                    <li>Definition: A local address used only within your own private network (e.g., home or office network).</li>
+                    <li>Analogy: Like a private, 4-digit extension number for an employee.</li>
+                    <li>Uniqueness: Must be unique only on your local network. The same address can appear on different private networks without conflict (e.g., 192.168.1.100 at home A vs. 192.168.1.100 at home B).</li>
+                    <li>Purpose: Enables devices on the same local network to communicate without globally unique addresses. Examples: laptop ↔ printer, phone ↔ Chromecast.</li>
+                    <li>Assignment: Assigned to devices by your router.</li>
+                    <li><strong>Reserved Ranges (private):</strong>
+                        <ul>
+                            <li>10.0.0.0 → 10.255.255.255 (used by large corporations)</li>
+                            <li>172.16.0.0 → 172.31.255.255 (used by medium-sized networks)</li>
+                            <li>192.168.0.0 → 192.168.255.255 (most common for home networks)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+        <br>
+        <h2>Difference between IPv4 and IPv6</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Aspect</th>
+                    <th>IPv4</th>
+                    <th>IPv6</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Address length</td>
+                    <td>32 bits</td>
+                    <td>128 bits</td>
+                </tr>
+                <tr>
+                    <td>Notation</td>
+                    <td>IPv4: dotted decimal (e.g., 192.0.2.45)</td>
+                    <td>IPv6: hexadecimal, colon-separated (e.g., 2001:0db8:85a3:0000:0000:8a2e:0370:7334)</td>
+                </tr>
+                <tr>
+                    <td>Address space</td>
+                    <td>IPv4: about 4.29 billion addresses</td>
+                    <td>IPv6: about 3.4 * 10^38 addresses</td>
+                </tr>
+                <tr>
+                    <td>Security</td>
+                    <td>No built-in security; external tools like IPSec needed</td>
+                    <td>IPSec is built-in for encryption and authentication</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <hr>
+        <br>
+        <h2>MAC Address</h2>
+        <p>A MAC (Media Access Control) Address is a unique, permanent serial number burned into every network-capable piece of hardware (your laptop's Wi-Fi card, your phone, your smart TV, the network port on your desktop).</p>
+        <p>A MAC address is a 48-bit number. To make it readable for humans, it's typically written as 12 hexadecimal digits.</p>
+        <p>The most common ways you'll see it displayed are:</p>
+        <ol>
+            <li>Colon-Separated (Most Common): 3C:22:FB:A3:B4:C5</li>
+            <li>Hyphen-Separated (Common on Windows): 3C-22-FB-A3-B4-C5</li>
+            <li>Period-Separated (Used by Cisco and other network gear): 3c22.fba3.b4c5</li>
+            <li>No Separators (Less common, seen in some software):3C22FBA3B4C5</li>
+        </ol>
+        <br>
+        <hr>
+        <br>
+        <h2>Port Number</h2>
+        <ul>
+            <li>Port numbers are numerical identifiers (0-65535) in computer networking that identify specific applications or services on a device.</li>
+            <li>They work with IP addresses to direct network traffic to the correct service on a machine, with common ports assigned to standard applications like HTTP (port 80) and HTTPS (port 443).</li>
+            <li>A port number is a 16-bit unsigned integer.
+                <ul>
+                    <li>16-bit: This means the number is stored using 16 binary digits (1s and 0s).</li>
+                    <li>Unsigned: This means it cannot be negative. The values are all positive.</li>
+                </ul>
+            </li>
+            <li>To prevent chaos, the internet authorities (IANA) have divided the 65,536 available ports into three categories.
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Aspect</th>
+                            <th>Well-Known Ports (Range: 0 - 1023)</th>
+                            <th>Registered Ports (Range: 1024 - 49151)</th>
+                            <th>Dynamic / Private / Ephemeral Ports (Range: 49152 - 65535)</th>
+                        </tr>
+                        <tr>
+                            <td>Purpose</td>
+                            <td>Reserved for common, fundamental services; requires administrative privileges to bind</td>
+                            <td>For specific applications or services; can be used by regular users; often registered with IANA</td>
+                            <td>Temporary ports chosen by the OS for outbound connections; not for listening</td>
+                        </tr>
+                        <tr>
+                            <td>Controlled By</td>
+                            <td>IANA (strictly managed)</td>
+                            <td>IANA (less strict; can register)</td>
+                            <td>No central owner; allocated by OS per connection</td>
+                        </tr>
+                        <tr>
+                            <td>Privileges to Use</td>
+                            <td>Administrative privileges required to bind listening services</td>
+                            <td>Regular user privileges; no need for root to use these ports</td>
+                            <td>Regular user privileges; no binding required for listening</td>
+                        </tr>
+                        <tr>
+                            <td>Typical Examples (Developer/MERN context)</td>
+                            <td>21: FTP, 22: SSH, 25: SMTP, 53: DNS, 80: HTTP, 443: HTTPS</td>
+                            <td>3000: React/Node dev server, 3306: MySQL, 5432: PostgreSQL, 27017: MongoDB, 8080: web server alternative</td>
+                            <td>Used automatically as the client-side source port when connecting to servers (e.g., browser to google.com:443)</td>
+                        </tr>
+                    </thead>
+                </table>
+            </li>
+        </ul>
+        <br>
+        <hr>
+        <br>
+        <h2>DNS(Domain Name System)</h2>
+        <p>
+            DNS is the global, distributed system that translates the human-friendly domain names into the computer-friendly IP addresses. Without it, you'd have to memorize hundreds of IP addresses to browse the web.
+        </p>
+        <ol>
+            <li>The browser checks local caches (browser, OS, and possibly router) for the IP address; if found, it connects immediately.</li>
+            <li>If not cached, the system queries a recursive DNS resolver (often your ISP’s, or public resolvers like 8.8.8.8 or 1.1.1.1).</li>
+            <li>The resolver traverses the DNS hierarchy—Root servers, then TLD servers, then the domain’s authoritative name servers—to find the IP.</li>
+            <li>The authoritative server returns the IP to the resolver, which caches it briefly and passes it to the OS.</li>
+            <li>The OS delivers the IP to the browser, which connects to the address (e.g., 142.250.72.206:443) to fetch the page.</li>
+        </ol>
+        <br><hr>
+        <br>
+        <p><strong>Hit play on the video below to watch a detailed explanation.</strong></p>
+        <iframe src="https://www.youtube.com/embed/1pcikNlDB-4" frameborder="1" height="300px" width="500px" allowfullscreen></iframe>
+    </main>
+</body>
+</html>

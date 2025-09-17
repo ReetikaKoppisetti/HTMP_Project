@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Media</title>
+</head>
+<body>
+    <header>
+        <a href="home.html">Go Back Home</a>
+        <br>
+        <br>
+        <hr>
+        <hr>
+    </header>
+    <h1>Multipage Website</h1>
+    <p>To create a multi-page website, you need to structure your website with multiple HTML files, one for each page, and link them together using anchor tag.</p>
+    <h2>Steps to create multi-page website:</h2>
+    <ol>
+        <li>Create Your HTML Files
+            <p>First, create an HTML file for each page of your website. A typical website has a few core pages:</p>
+            <ul>
+                <li>index.html: This is your home page.</li>
+                <li>about.html: This page provides information about you or your organization.</li>
+                <li>contact.html: This page contains contact information or a contact form.</li>
+            </ul>
+        </li>
+        <li>Link the Pages
+            <p>Next, use the HTML anchor tag (&lt;a&gt;) to create hyperlinks between your pages. The href attribute of the &lt;a&gt; tag specifies the destination URL, which in this case will be the name of your other HTML files.</p>
+            <img src="images/multipage.png" height="300" width="500" alt="Multipage">
+        </li>
+    </ol>
+    <br>
+    <hr>
+    <br>
+    <h1>HTML Media</h1>
+    <ol>
+        <li><h2>Getting a Video on the Page</h2></li>
+        <ul>
+            <li><p>The &lt;video&gt; tag is used to embed and play videos directly on a webpage without needing a third-party plugin.</p></li>
+            <li><strong>Key Attributes:</strong>
+                <ul>
+                    <li><strong>src:</strong><p> Specifies the path to the video file. For example, &lt;video src="movie.mp4"&gt;.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/src.png" ></td>
+                        </tr>
+                    </table>
+                    <li><strong>controls:</strong><p>Adds standard video controls like play, pause, volume, and a seek bar. Without this, the video is just an image.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/controls.png"></td>
+                        </tr>
+                    </table>
+                    <li><strong>autoplay:</strong><p>Makes the video start playing automatically when the page loads. Note that many browsers block this feature unless the video is muted.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/autoplay.png"></td>
+                        </tr>
+                    </table>
+                    <li><strong>muted:</strong><p>Mutes the video's audio. This is often used with autoplay to bypass browser restrictions.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/autoplay.png"></td>
+                        </tr>
+                    </table>
+                    <li><strong>width and height:</strong><p>Specifies the width and height of the video player.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/widthHeight.png"></td>
+                        </tr>
+                    </table>
+                    <li><strong>loop:</strong><p>Makes the video automatically restart from the beginning when it finishes. Great for background videos.</p></li>
+                    <li><strong>poster:</strong><p>This is a fantastic feature for user experience. It specifies an image to display before the video is played, just like a YouTube thumbnail.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/poster.png"></td>
+                        </tr>
+                    </table>
+                </ul>
+            </li>
+        </ul>
+        <li><h2>Embedding an audio file</h2></li>
+        <ul>
+            <li><p>The &lt;audio&gt; tag is  used to embed and play audio files on a web page without needing an external plugin. </p></li>
+            <li><strong>Key Attributes:</strong>
+                <ul>
+                    <li><strong>src:</strong><p> Specifies the path to the audio file. For example, &lt;audio src="song.mp3"&gt;.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/src.png" ></td>
+                        </tr>
+                    </table>
+                    <li><strong>controls:</strong><p>Displays the standard audio controls like play, pause, and volume. Without this attribute, the audio will not be visible to the user.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/controls.png"></td>
+                        </tr>
+                    </table>
+                    <li><strong>autoplay:</strong><p> Starts playing the audio automatically when the page loads. Note that many browsers prevent this to avoid an intrusive user experience.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/autoplay.png"></td>
+                        </tr>
+                    </table>
+                    <li><strong>muted:</strong><p>Mutes the audio. This is often used with autoplay to bypass browser restrictions on auto-playing sound.</p></li>
+                    <table border="1">
+                        <tr>
+                            <td><img src="images/autoplay.png"></td>
+                        </tr>
+                    </table>
+                    <li><strong>loop:</strong><p>Makes the audio file restart automatically after it finishes playing.</p></li>
+                </ul>
+            </li>
+        </ul>
+    </ol>
+    <br>
+    <ul>
+        <li><h2>Solving Real-World Problems</h2>
+            <ul>
+                <li><strong>Problem 1:</strong><p> Not all browsers support the same video formats.</p></li>
+                <li><strong>Solution:</strong><p>Instead of putting the src on the &lt;video&gt; tag itself, you can provide multiple formats inside the tag using the &lt;source&gt; element. The browser will go down the list and play the first one it supports.</p></li>
+                <table border="1">
+                    <tr>
+                        <td><img src="images/vid1.png"></td>
+                    </tr>
+                </table>
+            </ul>
+            <ul>
+                <li><strong>Problem 2:</strong><p> Your video is not accessible.</p></li>
+                <li><strong>Solution:</strong><p>The <track> element allows you to add timed text tracks, such as subtitles or captions. It's a self-closing tag that points to a special text file, usually in WebVTT (.vtt) format.</p></li>
+                <table border="1">
+                    <tr>
+                        <td><img src="images/vid2.png" height="400px" width="500px"></td>
+                    </tr>
+                </table>
+            </ul>
+        </li>
+    </ul>
+    <br>
+    <hr>
+    <br>
+    <h2>Ways to create the Copyright Symbol</h2>
+    <ol>
+        <li><h3>Using the Entity Name (Recommended)</h3>
+            <p>The most common and easiest way to create the copyright symbol is by using its entity name: &amp;copy;</p>
+            <table border="1">
+                <tr>
+                    <td><img src="images/copyright1.png"></td>
+                </tr>
+            </table>
+        </li>
+        <li><h3>Using the Entity Number</h3>
+            <p>This method uses the character's numerical code. It works just as well but is less descriptive.</p>
+            <table border="1">
+                <tr>
+                    <td><img src="images/copyright2.png"></td>
+                </tr>
+            </table>
+        </li>        
+    </ol>
+    <br>
+    <hr>
+    <br>
+    <p><strong>Hit play on the video below to watch a detailed explanation.</strong></p>
+    <iframe src="https://youtube.com/embed/NGYp1zCBthk?si=iH4TJWdMzSKSFgOZ" frameborder="1" allowfullscreen height="300px" width="500px"></iframe>
+</body>
+</html>

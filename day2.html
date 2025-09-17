@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+</head>
+<body>
+    <header>
+        <a href="home.html">Go Back Home</a>
+        <br><br>
+        <hr>
+        <hr>
+    </header>
+    <main>
+        <h1>HTML: Hyper Text Markup Language</h1>
+        <p>HTML stands for HyperText Markup Language. It is the standard language used to create and structure the content of a webpage.</p>
+        <ul>
+            <li>HyperText:This refers to the ability to create links that connect web pages to one another, making the web a connected "web" of information.</li>
+            <li>Markup Language:This means you use "tags" to surround your content, giving that content meaning and structure. You are "marking up" a plain text document.</li>
+        </ul>
+        <ol>
+            <li><h2>The Heading</h2>
+                <ul>
+                <li><p>Headings are tags used to define titles and subtitles on your page. They are crucial for creating a logical hierarchy and outline for your content.</p></li>
+                <ul>
+                    <li>h1:The most important heading, typically used only once per page for the main title.</li>
+                    <li>h2: A major section heading.</li>
+                    <li>h3: A sub-section heading under an h2.</li>
+                    <li>...and so on, down to h6, the least important heading.</li>    
+                </ul>
+                <li><p><strong>The Purpose:</strong>To structure your document in a way that is understandable to both humans and machines (like search engines and screen readers). It is not just for making text big; it is for giving the text structural importance.</p></li>
+                <li><strong>Syntax:</strong>
+                    <table border="1">
+                        <tr>
+                            <td>
+                                <p>&lt;h1&gt;Heading 1&lt;h1&gt;</p>
+                                <p>&lt;h2&gt;Heading 2&lt;h2&gt;</p>
+                                <p>&lt;h3&gt;Heading 3&lt;h3&gt;</p>
+                                <p>&lt;h4&gt;Heading 4&lt;h4&gt;</p>
+                                <p>&lt;h5&gt;Heading 5&lt;h5&gt;</p>
+                                <p>&lt;h6&gt;Heading 6&lt;h6&gt;</p>
+                            </td>
+                        </tr>
+                    </table>
+                    </li>
+                </ul>
+            </li>
+            <li><h2>The Paragraph</h2>
+                <ul>
+                <li><p>The paragraph tag is the most common tag you'll use. It's for grouping sentences and blocks of text together.</p></li>
+                <li><p><strong>The Purpose:</strong> To define a distinct paragraph of text. Browsers automatically add a little bit of space before and after a element, separating it from other content. You should not use multiple line breaks; you should use multiple  tags.</p></li>
+                <li><strong>Syntax:</strong>
+                <table border="1">
+                    <tr>
+                        <td><p>&lt;p&gt;This is the first paragraph.&lt;p&gt;</p></td>
+                    </tr>
+                </table>
+                </li>
+                </ul>
+            </li>
+            <li><h2>HTML Horizontal Rules</h2>
+                <ul>
+                    <li>The &lt;hr&gt; tag defines a thematic break in an HTML page, and is most often displayed as a horizontal rule.</li>
+                    <li>The &lt;hr&gt;element is used to separate content (or define a change) in an HTML page:</li>
+                    <li><strong>Syntax:</strong>
+                        <table border="1">
+                            <tr>
+                                <td><p>&lt;p&gt;This is the first paragraph.&lt;p&gt;</p>
+                                <p>&lt;hr&gt;</p>
+                                <p>&lt;p&gt;This is completely different topic.&lt;p&gt;</p></td>
+                            </tr>
+                        </table>
+                    </li>
+                </ul>
+            </li>
+            <li><h2>The Line Break Tag</h2>
+                <ul>
+                    <li><p>This tag tells the browser, "Stop writing on this line and immediately start on the next one." It's like hitting the Enter key once in a poem or an address.</p></li>
+                    <li><strong>Purpose:</strong>Creates a single line break.</li>
+                    <li><strong>Syntax:</strong>
+                        <table border="1">
+                            <tr>
+                                <td><p>&lt;p&gt;221B Baker Street &lt;br&gt; London,England &lt;p&gt;</p></td>
+                            </tr>
+                        </table>
+                    </li>
+                </ul>
+            </li>
+            <li><h2>List Elements (&lt;ul&gt;,&lt;ol&gt;,&lt;li&gt;)</h2>
+                <ul>
+                    <li>These tags are used to create lists. This is a perfect example of nesting.</li>
+                    <li><strong>Tags:</strong>
+                    <ul>
+                        <li>&lt;ul&gt;: An Unordered List. It creates a bulleted list.</li>
+                        <li>&lt;ol&gt;: An Ordered List. It creates a numbered list.</li>
+                        <li>&lt;li&gt;: A List Item. Each item in either type of list must be wrapped in an &lt;li&gt; tag.</li>
+                    </ul>
+                    <li><strong>Purpose:</strong> To group related items together in a list format.</li>
+                    </li>
+                </ul>
+            </li>
+            <li><h2>The Anchor Tag(&lt;a&gt;)</h2>
+            <ul>
+                <li>The Anchor tag is what makes the web "hypertext." It is used to create a hyperlink to another webpage, a file, or a location within the same page.</li>
+                <li>To make text (or an image) clickable, allowing users to navigate. It requires an attribute called href (hypertext reference) to specify the destination URL.</li>
+                <li><strong>Syntax:</strong>
+                <table border="1">
+                    <tr>
+                        <td><p>&lt;a href="https://www.coderarmy.in/"&gt;Vist Coder Army&lt;/a&gt;</p></td>
+                    </tr>
+                </table>
+                </li>
+                <li><strong>HTML Links-The target Attribute</strong>
+                    <p>By default, the linked page will be displayed in the current browser window. To change this, you must specify another target for the link.</p>
+                    <p>The target attribute can have one of the following values:</p>
+                    <ul>
+                        <li>_self - Default. Opens the document in the same window/tab as it was clicked</li>
+                        <li>_blank - Opens the document in a new window or tab</li>
+                    </ul>
+                </li>
+            </ul>
+            </li>  
+            <li><h2>The Image Tag (&lt;img&gt;)</h2>
+                <ul>
+                    <li>The Image tag is a self-closing tag used to embed an image onto your page.</li>
+                    <li><strong>Purpose:</strong>To display a visual image. It requires two main attributes:
+                    <ul>
+                        <li>src (source): The path or URL to the image file. This is mandatory.</li>
+                        <li>alt (alternative text): A description of the image. This is vital for accessibility (screen readers for the visually impaired will read this out) and for when the image fails to load.</li>
+                    </ul>
+                    <li><strong>Syntax:</strong>
+                        <table border="1">
+                            <tr>
+                                <td><p>&lt;img src="https://cdn.britannica.com/16/234216-050-C66F8665/beagle-hound-dog.jpg" height="300px" width="300px" alt="This is Dog Photo"&gt;</p></td>
+                            </tr>
+                        </table>
+                    </li>
+                    </li>
+                </ul>
+            </li> 
+        </ol>
+        <br>
+        <hr>
+        <br>
+        <p><strong>Hit play on the video below to watch a detailed explanation.</strong></p>
+        <iframe src="https://youtube.com/embed/GkZN_-HMCJ8?si=XammbIHwVtdqMCyd" frameborder="1" height="300px" width="500px" allowfullscreen></iframe>
+    </main>
+</body>
+</html>

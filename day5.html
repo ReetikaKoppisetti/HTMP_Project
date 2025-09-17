@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <header>
+        <a href="home.html">Go Back Home</a>
+        <br><br>
+        <hr>
+        <hr>
+    </header>
+    <main>
+        <h1>Forms in HTML</h1>
+        <ul>
+            <li><p>Forms are absolutely essential in HTML because they are the primary way a website can collect input from users and send that data to a server for processing.</p></li>
+            <li><p>Without forms, websites would largely be static displays of information, with no real interaction.</p></li>
+            <li><p>Uses for forms in HTML:</p>
+                <ul>
+                    <li><strong>User Registration/Login:</strong><p>Collecting usernames, passwords, email addresses to create and manage user accounts.</p></li>
+                    <li><strong>Contact Information:</strong><p> Getting names, emails, messages, and other details from users who want to reach out.</p></li>
+                    <li><strong>Orders/Purchases:</strong><p>Collecting product selections, quantities, shipping addresses, payment details for e-commerce transactions.</p></li>
+                    <li><strong>Surveys & Feedback:</strong><p>Gathering opinions, ratings, and suggestions to improve products, services, or content.</p></li>
+                </ul>
+            </li>
+        </ul>
+        <br>
+        <hr>
+        <br>
+
+        <h2>The &lt;form&gt; Elements</h2>
+        <ul>
+            <li><p>The HTML <form> element is used to create an HTML form for user input.</p></li>
+            <table border="1">
+                <pre>
+                    <code>
+                        &lt;form&gt;
+                            form elements
+                        &lt;/form&gt;    
+                    </code>
+                </pre>
+            </table>
+            <li><p>All the different Form elements are</p>
+                <ol>
+                    <li><h3>The &lt;input&gt; Element</h3>
+                        <ul>
+                            <li><p>The HTML &lt;input&gt; element is the most used form element.</p></li>
+                            <li><p>An &lt;input&gt; element can be displayed in many ways, depending on the type attribute.</p></li>
+                            <table border="1">
+                                <tr>
+                                    <th>Type</th>
+                                    <th>Description</th>
+                                </tr>
+                                <tr>
+                                    <td>&lt;input type="text"&gt;</td>
+                                    <td>Displays a single-line text input field</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;input type="radio"&gt;</td>
+                                    <td>Displays a radio button (for selecting one of many choices)</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;input type="checkbox"&gt;	</td>
+                                    <td>Displays a checkbox (for selecting zero or more of many choices)</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;input type="submit"&gt;</td>
+                                    <td>Displays a submit button (for submitting the form)</td>
+                                </tr>
+                                <tr>
+                                    <td>&lt;input type="button"&gt;</td>
+                                    <td>Displays a clickable button</td>
+                                </tr>
+                            </table>
+                        </ul>
+                    </li>
+                    <li><h3>The &lt;label&gt; Element</h3>
+                        <ul>
+                            <li><p>The &lt;label&gt; tag defines a label for many form elements.</p></li>
+                            <li><p>The &lt;label&gt; element is useful for screen-reader users, because the screen-reader will read out loud the label when the user focuses on the input element.</p></li>
+                            <li><p>The &lt;label&gt; element also helps users who have difficulty clicking on very small regions (such as radio buttons or checkboxes) - because when the user clicks the text within the &lt;label&gt; element, it toggles the radio button/checkbox.</p></li>
+                            <li><p>The for attribute of the &lt;label&gt; tag should be equal to the id attribute of the &lt;input&gt; element to bind them together.</p></li>
+                        </ul>
+                    </li>
+                    <li><h3>Radio Buttons</h3>
+                        <ul>
+                            <li><p>Radio buttons let a user select ONE of a limited number of choices.</p></li>
+                        </ul>
+                        <h4>Sample Code:</h4>
+                        <img src="images/radio_code.png" alt="Code" height="300px" width="500px">
+                        <h4>Output:</h4>
+                        <img src="images/radio_op.png" alt="Output" height="300px" width="500px">
+                    </li>
+                    <li><h3>Checkboxes</h3>
+                        <ul>
+                            <li><p>Checkboxes let a user select ZERO or MORE options of a limited number of choices.</p></li>
+                        </ul>
+                        <h4>Sample Code:</h4>
+                        <img src="images/checkbox_code.png" alt="Code" height="300px" width="500px">
+                        <h4>Output:</h4>
+                        <img src="images/checkbox_op.png" alt="Output" height="300px" width="500px">
+                    </li>
+                    <li><h3>The Submit Button</h3>
+                    <ul>
+                        <li><p>The &lt;input type="submit"&gt; defines a button for submitting the form data to a form-handler.</p></li>
+                        <img src="images/Screenshot 2025-09-15 223310.png" alt="Submit">
+                    </ul>
+                    </li>
+                    <li><h3>HTML &lt;select&gt; Tag</h3>
+                        <ul>
+                            <li><p>The &lt;select&gt; element is used to create a drop-down list.</p></li>
+                            <li><p>The name attribute is needed to reference the form data after the form is submitted.</p></li>
+                            <li><p>The id attribute is needed to associate the drop-down list with a label.</p></li>
+                            <li><p>The <option> tags inside the &lt;select&gt; element define the available options in the drop-down list.</p></li>
+                        </ul>
+                        <h4>Sample Code:</h4>
+                        <img src="images/select_code.png" alt="Code" height="300px" width="500px">
+                        <h4>Output:</h4>
+                        <img src="images/select_op.png" alt="Output" height="300px" width="500px">
+                    </li>
+                </ol>
+            </li>
+        </ul>
+        <br>
+        <hr>
+        <br>
+        <br>
+        <p><strong>Hit play on the video below to watch a detailed explanation.</strong></p>
+        <iframe src="https://youtube.com/embed/a4j9R_DvZ8M?si=iaTeedSskF4vAUar" frameborder="1" allowfullscreen height="300px" width="500px"></iframe>
+    </main>
+</body>
+</html>

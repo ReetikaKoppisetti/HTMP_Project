@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Path System</title>
+</head>
+<body>
+    <header>
+        <a href="home.html">Go Back Home</a>
+        <br><br>
+        <hr>
+        <hr>
+    </header>
+    <main>
+        <h1>File Path System and Boilerplate Code</h1>
+        <h2>File Path System</h2>
+        <p>The "fundamental truth" that a website is a collection of files is the reason we need a system for linking them all together.</p>
+        <p>There are two types of File paths:</p>
+        <ul>
+            <li>
+                <h3>Relative Path</h3>
+                <ul>
+            <li><p>A relative path is like giving directions from your current location. It describes the location of a file in relation to the HTML file that's asking for it. </p>
+            </li>
+            <li><p>Here are the different scenarios:</p>
+                <ol>
+                    <li><p>Linking to a file in the SAME folder.</p>
+                        <p>&lt;a href="about.html">About Us&lt;/a&gt;</p>
+                    </li>
+                    <li><p>Linking to a file in a SUB-FOLDER (Going Down).</p>
+                        <p>&lt;img src="images/logo.png" alt="My Website Logo"&gt;</p>
+                    </li>
+                    <li><p>Linking to a file in a PARENT FOLDER (Going Up).</p>
+                        <p>&lt;img src="../images/logo.png" alt="My Website Logo"&gt;</p>
+                    </li>
+                </ol>
+            </li>
+        </ul>
+            </li>
+            <li><h3>Absolute Path</h3>
+        <ul>
+            <li><p>Absolute paths are used when you are linking to a resource that is <strong>NOT on your own website.</strong></p>
+            <ul>
+                <li>Linking to another website.</li>
+                <li>Using a font from Google Fonts.</li>
+                <li>Using an image from an image-hosting service.</li>
+            </ul>
+            </li>
+            <li><p>It starts with http:// or https://.</p></li>
+            <li><p>&lt;a&gt; href="https://www.google.com"&gt;Search on Google&lt;/a&gt;</p></li>
+        </ul>
+            </li>
+        </ul>
+        <img src="https://linuxhandbook.com/content/images/2021/04/absolute-vs-relative-path-linux.png" height="400px" width="400px" alt="File Path">
+        <br>
+        <hr>
+        <br>
+        <h2> Why not use absolute paths for your own files?</h3>
+        <ul>
+            <li><p>Absolute paths are not used for your own files because they are not portable and they are not secure. They tie your code to a specific location on your computer or a web server, which makes your website break when you move it.</p>
+            <img src="File_path.png" height="400px" width="300px" alt="File Path">
+            <ul>
+                <li><p>An absolute path, like C:/Users/Arjun/Desktop/my-website/images/logo.png, is a specific address that only exists on your computer. When you upload your website to a web server, that path becomes invalid for everyone else. The server and other users' computers won't be able to find a C: drive or a user named Arjun, causing the image or link to be broken.</p></li>
+                <li><p>A relative path, like images/logo.png, on the other hand, describes a file's location in relation to the HTML file that's using it. This keeps your entire website folder self-contained and portable. You can move the folder to any location on any server, and all the links between your files will still work perfectly.</p></li>
+            </ul>
+            </li>
+        </ul>
+        <br><hr>
+        <br>
+        <h2>Path in different OS</h2>
+        <ol>
+            <li>
+                <h3>Absolute Path in Windows</h3>
+        <ul>
+            <li><p>The Windows file system is organized into separate drives, each identified by a letter (like C:, D:, etc.).</p>
+                <ul>
+                    <li><p><strong>Starting Point (The Root):</strong> An absolute path in Windows always starts with a drive letter followed by a colon and a backslash, like C:\. This is the "root" of that specific drive.</p></li>
+                    <li><p><strong>Directory Separator:</strong> Windows uses a backslash \ to separate directories and files in the path.</p></li>
+                </ul>        
+            </li>
+        </ul>
+        <table border="2">
+            <tr>
+                <td>
+                    <p><strong>Windows Structure:</strong></p>
+        <p>Drive:\Folder\SubFolder\file.txt</p>
+                </td>
+            </tr>
+        </table>
+        </li>
+        <li>
+                <h3>Absolute Path in macOS (and Linux)</h3>
+            <ul>
+            <li><p>The macOS file system (like Linux and other Unix-like systems) does not use drive letters. Instead, it has a single, unified file system.</p>
+                <ul>
+                    <li><p><strong>Starting Point (The Root):</strong>An absolute path in macOS always starts with a single forward slash /. This symbol represents the one and only root of the entire file system.</p></li>
+                    <li><p><strong>Directory Separator:</strong>macOS uses a forward slash / to separate directories and files. (This is the same separator used in web URLs, which is a helpful thing to remember).</p></li>
+                </ul>        
+            </li>
+        </ul>
+        <table border="2">
+            <tr>
+                <td>
+                    <p><strong>macOS Structure:</strong></p>
+        <p>/Folder/SubFolder/file.txt</p>
+                </td>
+            </tr>
+        </table>
+        </li>
+        </ol>
+        <br>
+        <hr>
+        <br>
+        <h2>Difference between Absolute path and Relative path</h3>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Relative Path</th>
+                    <th>Absolute Path (Web)</th>
+                    <th>Absolute Path (Local System)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Starting Point</td>
+                    <td>Current file's location (directory)</td>
+                    <td>Root of the domain (e.g., https://www.example.com/)</td>
+                    <td>Root of the file system (e.g., C:/, /)</td>
+                </tr>
+                <tr>
+                    <td>Description</td>
+                    <td>Describes location relative to the current file.</td>
+                    <td>Provides the full, complete URL to a resource.</td>
+                    <td>Provides the full, complete path on a specific computer.</td>
+                </tr>
+                <tr>
+                    <td>Example</td>
+                    <td>images/logo.png, ../about.html, ../../style.css	</td>
+                    <td>https://www.example.com/images/logo.png</td>
+                    <td>C:/Users/Arjun/Desktop/my-website/logo.png</td>
+                </tr>
+                <tr>
+                    <td>When to Use</td>
+                    <td>For linking to files within your own website or project structure.</td>
+                    <td>For linking to resources on other websites or different domains.</td>
+                    <td>Never use in web HTML for your own site's files. (Used by operating systems)</td>
+                </tr>
+                <tr>
+                    <td>Portability</td>
+                    <td>Highly Portable: Website can be moved, and links still work.</td>
+                    <td>Generally portable (as long as the external resource exists).</td>
+                    <td>Not Portable: Breaks if moved from the specific computer.</td>
+                </tr>
+                <tr>
+                    <td>Security Risk</td>
+                    <td>Minimal (when used correctly within your web root).</td>
+                    <td>Minimal (browser security still applies).</td>
+                    <td>Major Risk: Browser's sandbox prevents web content from accessing these.</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <hr>
+        <br>
+        <h2>HTML BoilerPlate Code</h2>
+        <ul>
+            <li><strong>Step 1: The First Principle (The Fundamental Truth)</strong>
+                <ul>
+                    <li><p>The fundamental truth is that a web browser is a program that needs specific, predictable instructions to do its job. It cannot guess your intentions.</p></li>
+                    <li><p>You can't just give it a file with a &lt;h1&gt; tag and expect it to know what kind of document it is, what language it's in, or how to render it properly.</p></li>
+                </ul>
+            </li>
+            <li><strong>Step 2: The Core Problem</strong></li>
+            <li><p>We need a way to give the browser essential "setup information" before it starts rendering our visible content (like paragraphs and images). This setup information needs to answer critical questions:</p></li>
+            <ul>
+                <li><p><strong>What version of HTML am I reading?</strong>(So I know which rules to follow).</p></li>
+                <li><p><strong>What character encoding should I use?</strong>(So characters like ©, ’, or ₹ are displayed correctly and not as gibberish like â€™).</p></li>
+                <li><p><strong>What should the title of the browser tab be?</strong></p></li>
+                <li><p><strong>"How should this page behave on a mobile device vs. a desktop?"</strong></p></li>
+            </ul>
+            </li>
+            <li>
+                <li><p><strong>Step 3: The Logical Solution - The Boilerplate</strong></p>
+                <ul>
+                    <li><p>The solution is to create a standard, universal starting template—a boilerplate. This is a block of code that you will start every single HTML file with. It's not something you need to reinvent each time; you just copy-paste it and fill in the blanks.</p></li>
+                    <li><p>It's the "blueprint of the house" that you need before you can start putting in the walls (&lt;h1&gt;) and windows (<img>).</p></li>
+                    <li><p>Let's build the modern HTML5 boilerplate from first principles:</p></li>
+                </ul>
+                </li>
+
+            </li>
+        </ul>
+        <img src="https://miro.medium.com/v2/1*c3oRfXVw7rrH0UAsCSEAUg.png" alt="HTML Boilerplate code" height="400px" width="550px">
+        <p>Let's break down each line and explain why it's necessary.</p>
+        <ol>
+            <li><h3><code>&lt;!DOCTYPE html&gt;</code></h3>
+                <ul>
+                    <li><strong>TheProblem:</strong> <p>In the past, there were many versions of HTML (HTML4, XHTML, etc.). The browser needed to know which set of rules to use to render the page.</p></li>
+                    <li><strong>The Solution:</strong><p>This is the very first line and it's called the Document Type Declaration. In modern HTML5, it's incredibly simple. This specific line tells the browser: "Use the latest, standard-compliant mode for rendering this HTML document." It's a switch that prevents the browser from falling back into "quirks mode" (an old mode for rendering non-standard pages). </p></li>
+                </ul>
+            </li>
+            <li><h3><code>&lt;html lang="en"&gt;...&lt;/html&gt;</code></h3>
+                <ul>
+                    <li><strong>TheProblem:</strong><p>The web is global. How do search engines (like Google) and screen readers (for accessibility) know what human language the content is written in?</p></li>
+                    <li><strong>The Solution:</strong><p> This is the<strong>root element</strong> that wraps your entire page. The lang="en" attribute declares that the primary language of the page content is English. This is very important for accessibility and SEO. You'd change "en" to "es" for Spanish, "hi" for Hindi, etc.</p></li>
+                </ul>
+            </li>
+            <li><h3><code>&lt;head&gt;...&lt;/head&gt;</code></h3>
+                <ul>
+                    <li><strong>TheProblem:</strong><p>As discussed, we need a place to put all the "behind-the-scenes" information that is for the browser, not for the user to see on the page.</p></li>
+                    <li><strong>The Solution:</strong><p>The <head> section is the container for this metadata. Nothing you put inside the <head> will be displayed in the main browser window.</p></li>
+                </ul>
+            </li>
+            <li><h3><code>&lt;meta charset="UTF-8"&gt;</code></h3>
+                <ul>
+                    <li><strong>TheProblem:</strong><p>Computers fundamentally only understand numbers. To display text, they use a "character set" to map numbers to letters. There are many different character sets, and if the browser uses the wrong one, your text will be garbled.</p></li>
+                    <li><strong>The Solution:</strong><p> This meta tag explicitly tells the browser to use <strong>UTF-8</strong>, which is the universal standard character set for the web. It can represent almost any character and symbol from any language in the world.<strong>This line is essential to prevent text-encoding issues.</strong></p></li>
+                </ul>
+            </li>
+            <li><h3>&lt;meta name="viewport" ...&gt;</h3>
+                <ul>
+                    <li><strong>TheProblem:</strong><p>A website can be viewed on a tiny phone screen or a giant desktop monitor. If you don't tell a mobile browser how to handle your page, it will try to render it as if it were on a desktop—resulting in a tiny, zoomed-out, unreadable page.</p></li>
+                    <li><strong>The Solution:</strong><p> This specific meta tag is the cornerstone of <strong>responsive design.</strong></p>
+                        <ul>
+                            <li>width=device-width: This tells the browser: "Make the page's width equal to the screen width of the device it's being viewed on."</li>
+                            <li>initial-scale=1.0: This sets the initial zoom level to 100% when the page is first loaded.</li>
+                            <li><strong>In simple terms: this line tells the browser to render the page in a way that is optimized for mobile screens.</strong></li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li><h3><code>&lt;title&gt;...&lt;/title&gt;</code></h3>
+                <ul>
+                    <li><strong>TheProblem:</strong><p>A user might have 20 tabs open. How do they identify your page? What name should appear when they bookmark your page?</p></li>
+                    <li><strong>The Solution:</strong><p>The &lt;title&gt; tag sets the text that appears in the browser tab, in bookmark lists, and in search engine results. It's a critical piece of metadata for both usability and SEO.</p></li>
+                </ul>
+            </li>
+            <li><h3><code>&lt;body&gt;...&lt;/body&gt;</code></h3>
+                <ul>
+                    <li><strong>TheProblem:</strong><p>Where do we put the actual visible content?</p></li>
+                    <li><strong>The Solution:</strong><p>The &lt;body&gt; section is the container for everything the user will actually see on the page: your headings, paragraphs, images, links, tables, etc. All the tags you've learned so far go inside the <body>.</p></li>
+                </ul>
+            </li>
+        </ol>
+        <br>
+        <hr>
+        <br>
+        <h2>The &lt;div&gt;(The Generic Box)</h2>
+        <p>The &lt;div&gt; tag, short for "division," is a generic container element in HTML.</p>
+        <pre>
+            <code>
+                &lt;div&&gt;
+                     &lt;img src="avatar.png"&gt;
+                     &lt;h2&gt;>Arjun Kumar&lt;/h2&gt;
+                     &lt;p&gt;Loves to code and teach HTML.&lt;/p&gt;
+                &lt;/div&gt;
+            </code>
+        </pre>
+        <ul><h3>Key Characteristics:</h3>
+        <ul>
+            <li><strong>Block-Level Element:</strong><p> By default, a &lt;div&gt; is a block-level element.</p>
+                <ul>
+                    <li>It typically starts on a new line.</li>
+                    <li>It takes up the full available width of its parent container.</li>
+                    <li>You can set its width, height, margin, and padding.</li>
+                </ul>
+            </li>
+            <li><strong>No Semantic Meaning on its Own:</strong><p>This is crucial. A &lt;div&gt; tag doesn't inherently describe the type of content it contains (unlike &lt;header&gt;, &lt;nav&gt;, or &lt;article&gt;). It's a purely structural element.</p></li>
+            <li><strong>Container for Other Elements:</strong><p>It can contain paragraphs, headings, images, lists, other divs, etc.</p></li>
+            <li><strong>Mainly for Styling and Scripting: </strong><p>Because it has no semantic meaning, its power comes when combined with CSS for styling or JavaScript for dynamic manipulation. You typically give a &lt;div&gt; a class or id attribute to target it with CSS or JavaScript.</p></li>
+        </ul>
+        </ul>
+        <h3>class and id (The Labels for the Box)</h3>
+        <ul>
+            <li><strong>id:</strong><p>We need a label for one, and only one, specific element on the entire page. It must be unique. This is perfect for major, one-of-a-kind layout sections like the main navigation bar or a search form. This is the id.</p></li>
+            <li><strong>class:</strong><p> We also need a label that we can apply to multiple elements to group them into a category. This is for things that have a similar style or function, like all the profile cards, all the error messages, or all the "buy now" buttons. This is the class.</p></li>
+            <li><strong>Example:</strong></li>
+            <pre>
+                <code>
+                    &lt;div id="main-header"&gt;...&lt;/div&gt;
+                    &lt;div id="featured-profile" class="profile-card"&gt;...&lt;/div&gt;
+                    &lt;div class="profile-card"&gt;...&lt;/div&gt;
+                    &lt;class="profile-card">...&lt;/div&gt;
+                </code>
+            </pre>
+        </ul>
+        <h3>The &lt;span&gt; (The Inline Highlighter)</h3>
+        <p> A &lt;span&gt; is like using a highlighter pen. You can mark a few words in a book without having to rip out the page and put it in a separate box.</p>
+        <p><strong>Example:</strong></p>
+                <table border="1">
+                    <tr>
+                        <td>&lt;p&gt;This is very &lt;span class="highlight"&gt;important&lt;/span&gt; information.&lt;/p&gt;
+                        </td>
+                    </tr>
+                </table>
+        <br>
+        <br>
+        <hr>
+        <br>
+        <h2>Header,Footer and Main</h2>
+        <ul>
+            <li><strong>&lt;header&gt;</strong><p>This is the box for the introductory content at the top of your page or a section. It typically contains your logo, site navigation (&lt;nav&gt;), and main heading.</p></li>
+            <li><strong>&lt;footer&gt;</strong><p>The box for the closing content at the bottom. It usually contains copyright info, contact details, and secondary links.</p></li>
+            <li><strong>&lt;main&gt;</strong><p>This is the most important one. It defines the main, unique content of that specific page. It should not contain things that are repeated on every page (like the header or footer). There should only be one &lt;main&gt; tag per page.</p></li>
+        </ul>
+        <br>
+        <hr>
+        <br>
+        <p><strong>Hit play on the video below to watch a detailed explanation.</strong></p>
+        <iframe src="https://youtube.com/embed/k78lNSAB8VY?si=vg_AN8M-faki3eBT" frameborder="1" allowfullscreen height="300px" width="500px"></iframe>
+    </main>
+</body>
+</html>
